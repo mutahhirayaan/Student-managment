@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\backend\\B0006Students.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1582567B-6B4B-3666-82F3-C57DE0912C3F}|B0006Students.Api\\B0006Students.Api.csproj|f:\\backend\\b0006students.api\\b0006students.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1582567B-6B4B-3666-82F3-C57DE0912C3F}|B0006Students.Api\\B0006Students.Api.csproj|solutionrelative:b0006students.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1582567B-6B4B-3666-82F3-C57DE0912C3F}|B0006Students.Api\\B0006Students.Api.csproj|f:\\backend\\b0006students.api\\b0006students.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1582567B-6B4B-3666-82F3-C57DE0912C3F}|B0006Students.Api\\B0006Students.Api.csproj|solutionrelative:b0006students.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|f:\\backend\\b0006students.api\\b0006students.reposetries\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|solutionrelative:b0006students.reposetries\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|f:\\backend\\b0006students.api\\b0006students.reposetries\\applicationuserreposetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|solutionrelative:b0006students.reposetries\\applicationuserreposetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|f:\\backend\\b0006students.api\\b0006students.reposetries\\bookreposetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5E3983-6B38-BB3C-18F6-9117C2B123B0}|B0006Students.Reposetries\\B0006Students.Reposetries.csproj|solutionrelative:b0006students.reposetries\\bookreposetry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\backend\\B0006Students.Api\\B0006Students.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "B0006Students.Api\\appsettings.json",
+              "ToolTip": "F:\\backend\\B0006Students.Api\\B0006Students.Api\\appsettings.json",
+              "RelativeToolTip": "B0006Students.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T20:03:37.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\backend\\B0006Students.Api\\B0006Students.Api\\Program.cs",
+              "RelativeDocumentMoniker": "B0006Students.Api\\Program.cs",
+              "ToolTip": "F:\\backend\\B0006Students.Api\\B0006Students.Api\\Program.cs",
+              "RelativeToolTip": "B0006Students.Api\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswD8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T19:54:34.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "B0006Students.Reposetries\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\ApplicationDbContext.cs",
+              "RelativeToolTip": "B0006Students.Reposetries\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T19:38:55.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUserReposetry.cs",
+              "DocumentMoniker": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\ApplicationUserReposetry.cs",
+              "RelativeDocumentMoniker": "B0006Students.Reposetries\\ApplicationUserReposetry.cs",
+              "ToolTip": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\ApplicationUserReposetry.cs",
+              "RelativeToolTip": "B0006Students.Reposetries\\ApplicationUserReposetry.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowBQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T19:38:37.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookReposetry.cs",
+              "DocumentMoniker": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\BookReposetry.cs",
+              "RelativeDocumentMoniker": "B0006Students.Reposetries\\BookReposetry.cs",
+              "ToolTip": "F:\\backend\\B0006Students.Api\\B0006Students.Reposetries\\BookReposetry.cs",
+              "RelativeToolTip": "B0006Students.Reposetries\\BookReposetry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T12:02:47.377Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

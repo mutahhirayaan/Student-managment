@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.Api/B0006Students.Api.csproj" />
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.Enums/B0006Students.Enums.csproj" />
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.Models/B0006Students.Models.csproj" />
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.Reposetries/B0006Students.Reposetries.csproj" />
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.Services/B0006Students.Services.csproj" />
+  <Project Path="F:/backend/B0006Students.Api/B0006Students.ViewModels/B0006Students.ViewModels.csproj" />
+</Solution>
